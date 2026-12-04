@@ -1,0 +1,12 @@
+services:
+  api:
+    build:
+      context: .
+      # args:
+      #   APP_UID: ${APP_UID:-1001}
+      #   APP_GID: ${APP_GID:-1001}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./config:/app/config
+      - ./host-data:/app/data
