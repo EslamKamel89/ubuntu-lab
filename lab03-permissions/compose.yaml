@@ -1,0 +1,6 @@
+services:
+  permission-lab:
+    build: .
+    container_name: permission-lab
+    stdin_open: true
+    tty: true
